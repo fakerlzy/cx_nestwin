@@ -1,0 +1,12 @@
+#ifndef DATA_ALGORITHM_GLOBAL_H
+#define DATA_ALGORITHM_GLOBAL_H
+
+#include <QtCore/qglobal.h>
+
+#if defined(DATA_ALGORITHM_LIBRARY)
+#  define DATA_ALGORITHM_EXPORT Q_DECL_EXPORT
+#else
+#  define DATA_ALGORITHM_EXPORT Q_DECL_IMPORT
+#endif
+
+#endif // CADMOTION_GLOBAL_H

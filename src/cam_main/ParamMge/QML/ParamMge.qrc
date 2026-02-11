@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/ParamMge">
+        <file>main.qml</file>
+        <file>Module/Parameter.qml</file>
+        <file>Module/DebugWindow.qml</file>
+        <file>Module/MainFrame.qml</file>
+        <file>InterFace/ParamMge.qml</file>
+    </qresource>
+</RCC>

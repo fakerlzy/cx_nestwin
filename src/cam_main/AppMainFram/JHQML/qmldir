@@ -1,0 +1,88 @@
+module JHQML
+singleton JParameter   1.0    ./Base/JParameter.qml
+JFrame_Basic           1.0    ./Base/JFrame_Basic.qml
+JFrame_Drag            1.0    ./Base/JFrame_Drag.qml
+JFrame_Title           1.0    ./Base/JFrame_Title.qml
+JWidget                1.0    ./Base/JWidget.qml
+JDialog                1.0    ./Base/JDialog.qml
+YPopup                 1.0    ./Base/YPopup.qml
+
+JLogBox                1.0    ./Function/JLogBox.qml
+JMotorCtrl             1.0    ./Function/JMotorCtrl.qml
+
+JButton_Icon           1.0    ./Tool/JButton_Icon.qml
+JButton_Icon2          1.0    ./Tool/JButton_Icon2.qml
+JButton_Icon3          1.0    ./Tool/JButton_Icon3.qml
+JButton_Icon_Text      1.0    ./Tool/JButton_Icon_Text.qml
+JColor_Button          1.0    ./Tool/JColor_Button.qml
+JColor_Icon            1.0    ./Tool/JColor_Icon.qml
+JButton_MT             1.0    ./Tool/JButton_MT.qml
+JButton_Simple         1.0    ./Tool/JButton_Simple.qml
+JButton_Text           1.0    ./Tool/JButton_Text.qml
+JButton_Text_Modal     1.0    ./Tool/JButton_Text_Modal.qml
+JTabBar                1.0    ./Tool/JTabBar.qml
+JTabButton             1.0    ./Tool/JTabButton.qml
+JTabSubButton          1.0    ./Tool/JTabSubButton.qml
+JTabIconButton         1.0    ./Tool/JTabIconButton.qml
+JTabTwoIconButton      1.0    ./Tool/JTabTwoIconButton.qml
+JTabTwoIconButton_t    1.0    ./Tool/JTabTwoIconButton_t.qml
+
+JTitleLine             1.0    ./Tool/JTitleLine.qml
+
+JInput_Basic           1.0    ./Tool/JInput_Basic.qml
+JInput_Item            1.0    ./Tool/JInput_Item.qml
+JInput_Autoset         1.0    ./Tool/JInput_Autoset.qml
+JInput_Suffix          1.0    ./Tool/JInput_Suffix.qml
+JInput_Suffix_1        1.0    ./Tool/JInput_Suffix_1.qml
+
+JText                  1.0    ./Tool/JText.qml
+JText_WordWrap         1.0    ./Tool/JText_WordWrap.qml
+JComboBox              1.0    ./Tool/JComboBox.qml
+JComboBox_Text         1.0    ./Tool/JComboBox_Text.qml
+JComboBox_Text_1       1.0    ./Tool/JComboBox_Text_1.qml
+
+JCheckBox              1.0    ./Tool/JCheckBox.qml
+
+JSlider                1.0    ./Tool/JSlider.qml
+JSlider_2              1.0    ./Tool/JSlider_2.qml
+JSlider_3              1.0    ./Tool/JSlider_3.qml
+JStatus_Icon           1.0    ./Tool/JStatus_Icon.qml
+
+JProgressBar           1.0    ./Tool/JProgressBar.qml
+JProgressBar_1         1.0    ./Tool/JProgressBar_1.qml
+
+JRadioButton           1.0    ./Tool/JRadioButton.qml
+JRadioButton_1           1.0    ./Tool/JRadioButton_1.qml
+JSwichButton_1         1.0    ./Tool/JSwichButton_1.qml
+Paint2D                1.0    ./Tool/Paint2D.qml
+
+TButton_Text           1.0    ./Tool/TButton_Text.qml
+TButton_MT             1.0    ./Tool/TButton_MT.qml
+TLogBox                1.0    ./Function/TLogBox.qml
+YLogSerial             1.0    ./Function/YLogSerial.qml
+TMotorCtrl             1.0    ./Tool/TMotorCtrl.qml
+TPropertyItem          1.0    ./Tool/TPropertyItem.qml
+
+PInput                 1.0    ./ParaSet/PInput.qml
+PComboBox              1.0    ./ParaSet/PComboBox.qml
+PCheckBox              1.0    ./ParaSet/PCheckBox.qml
+PSegLine               1.0    ./ParaSet/PSegLine.qml
+PGroupBox              1.0    ./ParaSet/PGroupBox.qml
+PText                  1.0    ./ParaSet/PText.qml
+PButtonText            1.0    ./ParaSet/PButtonText.qml
+PButtonIcon            1.0    ./ParaSet/PButtonIcon.qml
+PRadioButton           1.0    ./ParaSet/PRadioButton.qml
+PIconTextBtn           1.0    ./ParaSet/PIconTextBtn.qml
+
+CamItem_WatchList      1.0    ./Tool/CamItem_WatchList.qml
+CamSpaceLine           1.0    ./Tool/CamSpaceLine.qml
+CamButton_Normal       1.0    ./Tool/CamButton_Normal.qml
+CamButton_Combo        1.0    ./Tool/CamButton_Combo.qml
+CamButton_Combo_Radio  1.0    ./Tool/CamButton_Combo_Radio.qml
+CamButton_Check        1.0    ./Tool/CamButton_Check.qml
+CamButton_Radio        1.0    ./Tool/CamButton_Radio.qml
+CamButton_Menu         1.0    ./Tool/CamButton_Menu.qml
+CamEdit_NumLine        1.0    ./Tool/CamEdit_NumLine.qml
+CamMenu                1.0    ./Tool/CamMenu.qml
+CamProgressBar         1.0    ./Tool/CamProgressBar.qml
+

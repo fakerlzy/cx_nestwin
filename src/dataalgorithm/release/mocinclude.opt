@@ -1,0 +1,59 @@
+-IC:/Qt/Qt5.12.9/5.12.9/msvc2017_64/mkspecs/win32-msvc
+-IC:/Users/MX18040/Desktop/code/src/dataalgorithm
+-IC:/Users/MX18040/Desktop/code/src/dataalgorithm/Eigen
+-IC:/Users/MX18040/Desktop/code/src/dataalgorithm/image
+-IC:/Users/MX18040/Desktop/code/src/dataalgorithm/Include
+-IC:/Users/MX18040/Desktop/code/src/dataalgorithm/matrix
+-IC:/Users/MX18040/Desktop/code/src/dataalgorithm/numerical
+-IC:/Users/MX18040/Desktop/code/src/dataalgorithm/nurbs
+-IC:/Users/MX18040/Desktop/code/src/dataalgorithm/Include
+-IC:/Users/MX18040/Desktop/code/src/basestruct
+-IC:/Users/MX18040/Desktop/code/src/basestruct/Include
+-IC:/Users/MX18040/Desktop/code/include
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct
+-IC:/Users/MX18040/Desktop/code/src/dataalgorithm/Include/clipper2
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/eigen-3.4.0
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/cppcoro
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/GSL
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/Clipper2
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/cppcoro/include
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/Clipper2/CPP/Clipper2Lib/include
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/concepts
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/meta
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/std
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/std/detail
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/range/v3
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/range/v3/action
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/range/v3/algorithm
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/range/v3/algorithm/aux_
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/range/v3/detail
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/range/v3/experimental/utility
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/range/v3/experimental/view
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/range/v3/functional
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/range/v3/iterator
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/range/v3/numeric
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/range/v3/range
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/range/v3/utility
+-IC:/Users/MX18040/Desktop/code/include/BaseStruct/ThirdParty/range-v3/include/range/v3/view
+-IC:/Qt/Qt5.12.9/5.12.9/msvc2017_64/include
+-IC:/Qt/Qt5.12.9/5.12.9/msvc2017_64/include/QtQuick
+-IC:/Qt/Qt5.12.9/5.12.9/msvc2017_64/include/QtQml
+-IC:/Qt/Qt5.12.9/5.12.9/msvc2017_64/include/QtNetwork
+-IC:/Qt/Qt5.12.9/5.12.9/msvc2017_64/include/QtPrintSupport
+-IC:/Qt/Qt5.12.9/5.12.9/msvc2017_64/include/QtWidgets
+-IC:/Qt/Qt5.12.9/5.12.9/msvc2017_64/include/QtGui
+-IC:/Qt/Qt5.12.9/5.12.9/msvc2017_64/include/QtANGLE
+-IC:/Qt/Qt5.12.9/5.12.9/msvc2017_64/include/QtSql
+-IC:/Qt/Qt5.12.9/5.12.9/msvc2017_64/include/QtConcurrent
+-IC:/Qt/Qt5.12.9/5.12.9/msvc2017_64/include/QtCore
+-IC:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include
+-IC:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\ATLMFC\include
+-IC:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Auxiliary\VS\include
+-IC:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt
+-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um
+-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared
+-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt
+-IC:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt
+-IC:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\include\um

@@ -1,0 +1,522 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{A43A8D29-9C46-383C-A705-3A82397402A5}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.22621.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>BaseStruct</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\CAM\BaseStruct\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">BaseStruct.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">BaseStruct</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\CAM\BaseStruct\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">BaseStruct.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">BaseStruct</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\CAM\BaseStruct\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">BaseStruct.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">BaseStruct</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\CAM\BaseStruct\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">BaseStruct.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">BaseStruct</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.dll</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <PropertyGroup />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\CAM\BaseStruct;D:\CAM\BaseStruct\BaseStruct_autogen\include_Debug;D:\CAM\BaseStruct\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtConcurrent" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtCore" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/./mkspecs/win32-msvc" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtNetwork" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtQml" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtQuick" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtQmlModels" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtGui" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtANGLE" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtSql" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtWidgets"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;BASESTRUCT_LIBRARY;QT_DEPRECATED_WARNINGS;QT_CONCURRENT_LIB;QT_CORE_LIB;QT_NETWORK_LIB;QT_QML_LIB;QT_QUICK_LIB;QT_QMLMODELS_LIB;QT_GUI_LIB;QT_SQL_LIB;QT_WIDGETS_LIB;CMAKE_INTDIR="Debug";BaseStruct_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;BASESTRUCT_LIBRARY;QT_DEPRECATED_WARNINGS;QT_CONCURRENT_LIB;QT_CORE_LIB;QT_NETWORK_LIB;QT_QML_LIB;QT_QUICK_LIB;QT_QMLMODELS_LIB;QT_GUI_LIB;QT_SQL_LIB;QT_WIDGETS_LIB;CMAKE_INTDIR=\"Debug\";BaseStruct_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\CAM\BaseStruct;D:\CAM\BaseStruct\BaseStruct_autogen\include_Debug;D:\CAM\BaseStruct\Include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtConcurrent;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtCore;C:\Qt\5.15.2\5.15.2\msvc2019_64\.\mkspecs\win32-msvc;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtNetwork;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQml;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQuick;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQmlModels;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtGui;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtANGLE;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtSql;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtWidgets;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\CAM\BaseStruct;D:\CAM\BaseStruct\BaseStruct_autogen\include_Debug;D:\CAM\BaseStruct\Include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtConcurrent;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtCore;C:\Qt\5.15.2\5.15.2\msvc2019_64\.\mkspecs\win32-msvc;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtNetwork;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQml;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQuick;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQmlModels;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtGui;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtANGLE;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtSql;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtWidgets;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreBuildEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Automatic MOC for target BaseStruct</Message>
+      <Command>setlocal
+cd D:\CAM\BaseStruct
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\cmake\bin\cmake.exe" -E cmake_autogen D:/CAM/BaseStruct/CMakeFiles/BaseStruct_autogen.dir/AutogenInfo.json Debug
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Concurrentd.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Quickd.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5QmlModelsd.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Qmld.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Networkd.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Sqld.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Widgetsd.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Guid.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Cored.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/CAM/BaseStruct/Debug/BaseStruct.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/CAM/BaseStruct/Debug/BaseStruct.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\CAM\BaseStruct;D:\CAM\BaseStruct\BaseStruct_autogen\include_Release;D:\CAM\BaseStruct\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtConcurrent" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtCore" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/./mkspecs/win32-msvc" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtNetwork" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtQml" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtQuick" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtQmlModels" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtGui" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtANGLE" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtSql" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtWidgets"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BASESTRUCT_LIBRARY;QT_DEPRECATED_WARNINGS;QT_CONCURRENT_LIB;QT_CORE_LIB;QT_NO_DEBUG;QT_NETWORK_LIB;QT_QML_LIB;QT_QUICK_LIB;QT_QMLMODELS_LIB;QT_GUI_LIB;QT_SQL_LIB;QT_WIDGETS_LIB;CMAKE_INTDIR="Release";BaseStruct_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BASESTRUCT_LIBRARY;QT_DEPRECATED_WARNINGS;QT_CONCURRENT_LIB;QT_CORE_LIB;QT_NO_DEBUG;QT_NETWORK_LIB;QT_QML_LIB;QT_QUICK_LIB;QT_QMLMODELS_LIB;QT_GUI_LIB;QT_SQL_LIB;QT_WIDGETS_LIB;CMAKE_INTDIR=\"Release\";BaseStruct_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\CAM\BaseStruct;D:\CAM\BaseStruct\BaseStruct_autogen\include_Release;D:\CAM\BaseStruct\Include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtConcurrent;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtCore;C:\Qt\5.15.2\5.15.2\msvc2019_64\.\mkspecs\win32-msvc;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtNetwork;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQml;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQuick;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQmlModels;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtGui;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtANGLE;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtSql;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtWidgets;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\CAM\BaseStruct;D:\CAM\BaseStruct\BaseStruct_autogen\include_Release;D:\CAM\BaseStruct\Include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtConcurrent;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtCore;C:\Qt\5.15.2\5.15.2\msvc2019_64\.\mkspecs\win32-msvc;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtNetwork;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQml;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQuick;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQmlModels;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtGui;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtANGLE;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtSql;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtWidgets;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreBuildEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Automatic MOC for target BaseStruct</Message>
+      <Command>setlocal
+cd D:\CAM\BaseStruct
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\cmake\bin\cmake.exe" -E cmake_autogen D:/CAM/BaseStruct/CMakeFiles/BaseStruct_autogen.dir/AutogenInfo.json Release
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Concurrent.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Quick.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5QmlModels.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Qml.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Network.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Sql.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Widgets.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Gui.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Core.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/CAM/BaseStruct/Release/BaseStruct.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/CAM/BaseStruct/Release/BaseStruct.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\CAM\BaseStruct;D:\CAM\BaseStruct\BaseStruct_autogen\include_MinSizeRel;D:\CAM\BaseStruct\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtConcurrent" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtCore" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/./mkspecs/win32-msvc" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtNetwork" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtQml" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtQuick" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtQmlModels" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtGui" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtANGLE" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtSql" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtWidgets"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BASESTRUCT_LIBRARY;QT_DEPRECATED_WARNINGS;QT_CONCURRENT_LIB;QT_CORE_LIB;QT_NO_DEBUG;QT_NETWORK_LIB;QT_QML_LIB;QT_QUICK_LIB;QT_QMLMODELS_LIB;QT_GUI_LIB;QT_SQL_LIB;QT_WIDGETS_LIB;CMAKE_INTDIR="MinSizeRel";BaseStruct_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BASESTRUCT_LIBRARY;QT_DEPRECATED_WARNINGS;QT_CONCURRENT_LIB;QT_CORE_LIB;QT_NO_DEBUG;QT_NETWORK_LIB;QT_QML_LIB;QT_QUICK_LIB;QT_QMLMODELS_LIB;QT_GUI_LIB;QT_SQL_LIB;QT_WIDGETS_LIB;CMAKE_INTDIR=\"MinSizeRel\";BaseStruct_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\CAM\BaseStruct;D:\CAM\BaseStruct\BaseStruct_autogen\include_MinSizeRel;D:\CAM\BaseStruct\Include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtConcurrent;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtCore;C:\Qt\5.15.2\5.15.2\msvc2019_64\.\mkspecs\win32-msvc;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtNetwork;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQml;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQuick;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQmlModels;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtGui;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtANGLE;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtSql;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtWidgets;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\CAM\BaseStruct;D:\CAM\BaseStruct\BaseStruct_autogen\include_MinSizeRel;D:\CAM\BaseStruct\Include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtConcurrent;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtCore;C:\Qt\5.15.2\5.15.2\msvc2019_64\.\mkspecs\win32-msvc;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtNetwork;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQml;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQuick;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQmlModels;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtGui;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtANGLE;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtSql;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtWidgets;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreBuildEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Automatic MOC for target BaseStruct</Message>
+      <Command>setlocal
+cd D:\CAM\BaseStruct
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\cmake\bin\cmake.exe" -E cmake_autogen D:/CAM/BaseStruct/CMakeFiles/BaseStruct_autogen.dir/AutogenInfo.json MinSizeRel
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Concurrent.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Quick.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5QmlModels.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Qml.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Network.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Sql.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Widgets.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Gui.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Core.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/CAM/BaseStruct/MinSizeRel/BaseStruct.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/CAM/BaseStruct/MinSizeRel/BaseStruct.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\CAM\BaseStruct;D:\CAM\BaseStruct\BaseStruct_autogen\include_RelWithDebInfo;D:\CAM\BaseStruct\Include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtConcurrent" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtCore" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/./mkspecs/win32-msvc" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtNetwork" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtQml" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtQuick" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtQmlModels" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtGui" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtANGLE" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtSql" /external:I "C:/Qt/5.15.2/5.15.2/msvc2019_64/include/QtWidgets"</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <RuntimeTypeInfo>true</RuntimeTypeInfo>
+      <SupportJustMyCode></SupportJustMyCode>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BASESTRUCT_LIBRARY;QT_DEPRECATED_WARNINGS;QT_CONCURRENT_LIB;QT_CORE_LIB;QT_NO_DEBUG;QT_NETWORK_LIB;QT_QML_LIB;QT_QUICK_LIB;QT_QMLMODELS_LIB;QT_GUI_LIB;QT_SQL_LIB;QT_WIDGETS_LIB;CMAKE_INTDIR="RelWithDebInfo";BaseStruct_EXPORTS</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;BASESTRUCT_LIBRARY;QT_DEPRECATED_WARNINGS;QT_CONCURRENT_LIB;QT_CORE_LIB;QT_NO_DEBUG;QT_NETWORK_LIB;QT_QML_LIB;QT_QUICK_LIB;QT_QMLMODELS_LIB;QT_GUI_LIB;QT_SQL_LIB;QT_WIDGETS_LIB;CMAKE_INTDIR=\"RelWithDebInfo\";BaseStruct_EXPORTS</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\CAM\BaseStruct;D:\CAM\BaseStruct\BaseStruct_autogen\include_RelWithDebInfo;D:\CAM\BaseStruct\Include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtConcurrent;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtCore;C:\Qt\5.15.2\5.15.2\msvc2019_64\.\mkspecs\win32-msvc;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtNetwork;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQml;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQuick;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQmlModels;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtGui;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtANGLE;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtSql;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtWidgets;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\CAM\BaseStruct;D:\CAM\BaseStruct\BaseStruct_autogen\include_RelWithDebInfo;D:\CAM\BaseStruct\Include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtConcurrent;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtCore;C:\Qt\5.15.2\5.15.2\msvc2019_64\.\mkspecs\win32-msvc;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtNetwork;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQml;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQuick;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtQmlModels;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtGui;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtANGLE;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtSql;C:\Qt\5.15.2\5.15.2\msvc2019_64\include\QtWidgets;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <PreBuildEvent>
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message>Automatic MOC for target BaseStruct</Message>
+      <Command>setlocal
+cd D:\CAM\BaseStruct
+if %errorlevel% neq 0 goto :cmEnd
+D:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\cmake\bin\cmake.exe" -E cmake_autogen D:/CAM/BaseStruct/CMakeFiles/BaseStruct_autogen.dir/AutogenInfo.json RelWithDebInfo
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+    </PreBuildEvent>
+    <Link>
+      <AdditionalDependencies>C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Concurrent.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Quick.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5QmlModels.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Qml.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Network.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Sql.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Widgets.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Gui.lib;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\Qt5Core.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImportLibrary>D:/CAM/BaseStruct/RelWithDebInfo/BaseStruct.lib</ImportLibrary>
+      <ProgramDataBaseFile>D:/CAM/BaseStruct/RelWithDebInfo/BaseStruct.pdb</ProgramDataBaseFile>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\CAM\BaseStruct\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/CAM/BaseStruct/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\cmake\bin\cmake.exe" -SD:/CAM/BaseStruct -BD:/CAM/BaseStruct --check-stamp-file D:/CAM/BaseStruct/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeCInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeCXXInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeGenericSystem.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeLanguageInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeParseArguments.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeRCInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\GNUInstallDirs.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Linker\MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Linker\MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\WindowsPaths.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5\Qt5Config.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5\Qt5ConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5\Qt5ModuleLocation.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Concurrent\Qt5ConcurrentConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Concurrent\Qt5ConcurrentConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfigExtrasMkspecDir.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreMacros.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5GuiConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5GuiConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5GuiConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QGifPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QICNSPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QICOPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QJpegPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QMinimalIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QOffscreenIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QSvgIconPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QSvgPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QTgaPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QTiffPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QTuioTouchPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWbmpPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWebpPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWindowsDirect2DIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWindowsIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QXdgDesktopPortalThemePlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Network\Qt5NetworkConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Network\Qt5NetworkConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Network\Qt5Network_QGenericEnginePlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5QmlConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5QmlConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5QmlConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QDebugMessageServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QLocalClientConnectionFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlDebugServerFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlDebuggerServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlInspectorServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlNativeDebugConnectorFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlNativeDebugServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlPreviewServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlProfilerServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQuickProfilerAdapterFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QTcpServerConnectionFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5QmlModels\Qt5QmlModelsConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5QmlModels\Qt5QmlModelsConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Quick\Qt5QuickConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Quick\Qt5QuickConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Quick\Qt5Quick_QSGD3D12Adaptation.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5SqlConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5SqlConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5Sql_QODBCDriverPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5Sql_QPSQLDriverPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5Sql_QSQLiteDriverPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsMacros.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5Widgets_QWindowsVistaStylePlugin.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeCCompiler.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeCXXCompiler.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeRCCompiler.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\CAM\BaseStruct\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/CAM/BaseStruct/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\cmake\bin\cmake.exe" -SD:/CAM/BaseStruct -BD:/CAM/BaseStruct --check-stamp-file D:/CAM/BaseStruct/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeCInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeCXXInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeGenericSystem.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeLanguageInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeParseArguments.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeRCInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\GNUInstallDirs.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Linker\MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Linker\MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\WindowsPaths.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5\Qt5Config.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5\Qt5ConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5\Qt5ModuleLocation.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Concurrent\Qt5ConcurrentConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Concurrent\Qt5ConcurrentConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfigExtrasMkspecDir.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreMacros.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5GuiConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5GuiConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5GuiConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QGifPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QICNSPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QICOPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QJpegPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QMinimalIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QOffscreenIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QSvgIconPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QSvgPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QTgaPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QTiffPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QTuioTouchPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWbmpPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWebpPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWindowsDirect2DIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWindowsIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QXdgDesktopPortalThemePlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Network\Qt5NetworkConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Network\Qt5NetworkConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Network\Qt5Network_QGenericEnginePlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5QmlConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5QmlConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5QmlConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QDebugMessageServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QLocalClientConnectionFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlDebugServerFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlDebuggerServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlInspectorServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlNativeDebugConnectorFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlNativeDebugServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlPreviewServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlProfilerServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQuickProfilerAdapterFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QTcpServerConnectionFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5QmlModels\Qt5QmlModelsConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5QmlModels\Qt5QmlModelsConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Quick\Qt5QuickConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Quick\Qt5QuickConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Quick\Qt5Quick_QSGD3D12Adaptation.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5SqlConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5SqlConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5Sql_QODBCDriverPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5Sql_QPSQLDriverPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5Sql_QSQLiteDriverPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsMacros.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5Widgets_QWindowsVistaStylePlugin.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeCCompiler.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeCXXCompiler.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeRCCompiler.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\CAM\BaseStruct\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/CAM/BaseStruct/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\cmake\bin\cmake.exe" -SD:/CAM/BaseStruct -BD:/CAM/BaseStruct --check-stamp-file D:/CAM/BaseStruct/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeCInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeCXXInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeGenericSystem.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeLanguageInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeParseArguments.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeRCInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\GNUInstallDirs.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Linker\MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Linker\MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\WindowsPaths.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5\Qt5Config.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5\Qt5ConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5\Qt5ModuleLocation.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Concurrent\Qt5ConcurrentConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Concurrent\Qt5ConcurrentConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfigExtrasMkspecDir.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreMacros.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5GuiConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5GuiConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5GuiConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QGifPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QICNSPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QICOPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QJpegPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QMinimalIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QOffscreenIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QSvgIconPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QSvgPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QTgaPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QTiffPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QTuioTouchPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWbmpPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWebpPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWindowsDirect2DIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWindowsIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QXdgDesktopPortalThemePlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Network\Qt5NetworkConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Network\Qt5NetworkConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Network\Qt5Network_QGenericEnginePlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5QmlConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5QmlConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5QmlConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QDebugMessageServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QLocalClientConnectionFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlDebugServerFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlDebuggerServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlInspectorServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlNativeDebugConnectorFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlNativeDebugServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlPreviewServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlProfilerServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQuickProfilerAdapterFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QTcpServerConnectionFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5QmlModels\Qt5QmlModelsConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5QmlModels\Qt5QmlModelsConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Quick\Qt5QuickConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Quick\Qt5QuickConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Quick\Qt5Quick_QSGD3D12Adaptation.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5SqlConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5SqlConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5Sql_QODBCDriverPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5Sql_QPSQLDriverPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5Sql_QSQLiteDriverPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsMacros.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5Widgets_QWindowsVistaStylePlugin.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeCCompiler.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeCXXCompiler.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeRCCompiler.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\CAM\BaseStruct\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/CAM/BaseStruct/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\cmake\bin\cmake.exe" -SD:/CAM/BaseStruct -BD:/CAM/BaseStruct --check-stamp-file D:/CAM/BaseStruct/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeCInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeCXXInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeGenericSystem.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeInitializeConfigs.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeLanguageInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeParseArguments.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeRCInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\CMakeSystemSpecificInitialize.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Compiler\MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\GNUInstallDirs.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Internal\CMakeCLinkerInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Internal\CMakeCXXLinkerInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Internal\CMakeCommonLinkerInformation.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Linker\MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Linker\MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Linker\MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Linker\Windows-MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-Initialize.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\Windows.cmake;C:\Program Files\cmake\share\cmake-4.0\Modules\Platform\WindowsPaths.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5\Qt5Config.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5\Qt5ConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5\Qt5ModuleLocation.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Concurrent\Qt5ConcurrentConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Concurrent\Qt5ConcurrentConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfigExtrasMkspecDir.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Core\Qt5CoreMacros.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5GuiConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5GuiConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5GuiConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QGifPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QICNSPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QICOPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QJpegPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QMinimalIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QOffscreenIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QSvgIconPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QSvgPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QTgaPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QTiffPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QTuioTouchPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWbmpPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWebpPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWindowsDirect2DIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QWindowsIntegrationPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Gui\Qt5Gui_QXdgDesktopPortalThemePlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Network\Qt5NetworkConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Network\Qt5NetworkConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Network\Qt5Network_QGenericEnginePlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5QmlConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5QmlConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5QmlConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QDebugMessageServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QLocalClientConnectionFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlDebugServerFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlDebuggerServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlInspectorServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlNativeDebugConnectorFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlNativeDebugServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlPreviewServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQmlProfilerServiceFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QQuickProfilerAdapterFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Qml\Qt5Qml_QTcpServerConnectionFactory.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5QmlModels\Qt5QmlModelsConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5QmlModels\Qt5QmlModelsConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Quick\Qt5QuickConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Quick\Qt5QuickConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Quick\Qt5Quick_QSGD3D12Adaptation.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5SqlConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5SqlConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5Sql_QODBCDriverPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5Sql_QPSQLDriverPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Sql\Qt5Sql_QSQLiteDriverPlugin.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsConfig.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsConfigExtras.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsConfigVersion.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5WidgetsMacros.cmake;C:\Qt\5.15.2\5.15.2\msvc2019_64\lib\cmake\Qt5Widgets\Qt5Widgets_QWindowsVistaStylePlugin.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeCCompiler.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeCXXCompiler.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeRCCompiler.cmake;D:\CAM\BaseStruct\CMakeFiles\4.0.0-rc4\CMakeSystem.cmake;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\CAM\BaseStruct\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\CAM\BaseStruct\BaseStruct_autogen\mocs_compilation_Debug.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="D:\CAM\BaseStruct\BaseStruct.cpp" />
+    <ClInclude Include="D:\CAM\BaseStruct\BaseStruct.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\BaseStruct_global.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\BaseGeoUtil.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\BoardLibrary.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\CCurve.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\CDraw.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\CGroup.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\CLineEx.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\CPiece.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\CRectEx.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\CSortFunc.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\CadMath.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\ColorInit.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\CommonHeader.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\ElementArc.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\ElementBase.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\ElementBezier.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\ElementCircle.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\ElementEllipse.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\ElementImage.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\ElementPoint.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\ElementPolyline.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\ElementSpline.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\ElementText.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\FiberLaserTech.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\ImageProvider.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\LayerInfo.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\NestResult.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\PartsLibrary.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\TemplateLibrary.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\DataBasic\global.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\LightDB\MxDatabase.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\LightDB\MxElemIdManager.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\LightDB\MxElement.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\LightDB\MxElementId.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\LightDB\MxElementRec.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\LightDB\MxElementTable.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\SPLineSrc\CBSpline_1.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\SPLineSrc\parson.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\SPLineSrc\tinyspline.h" />
+    <ClInclude Include="D:\CAM\BaseStruct\Include\SPLineSrc\tinysplinecxx.h" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\BaseGeoUtil.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\BoardLibrary.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\CCurve.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\CDraw.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\CGroup.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\CLineEx.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\CPiece.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\CRectEx.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\CSortFunc.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\CadMath.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\ColorInit.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\CommonHeader.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\ElementArc.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\ElementBase.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\ElementBezier.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\ElementCircle.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\ElementEllipse.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\ElementImage.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\ElementPoint.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\ElementPolyline.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\ElementSpline.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\ElementText.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\FiberLaserTech.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\ImageProvider.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\LayerInfo.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\NestResult.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\PartsLibrary.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\TemplateLibrary.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\DataBasic\global.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\LightDB\MxDatabase.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\LightDB\MxElemIdManager.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\LightDB\MxElement.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\LightDB\MxElementId.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\LightDB\MxElementRec.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\LightDB\MxElementTable.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\SPLineSrc\CBSpline_1.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\SPLineSrc\parson.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\SPLineSrc\tinyspline.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\Source\SPLineSrc\tinysplinecxx.cpp" />
+    <ClCompile Include="D:\CAM\BaseStruct\BaseStruct_autogen\mocs_compilation_Release.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="D:\CAM\BaseStruct\BaseStruct_autogen\mocs_compilation_MinSizeRel.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="D:\CAM\BaseStruct\BaseStruct_autogen\mocs_compilation_RelWithDebInfo.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\CAM\BaseStruct\ZERO_CHECK.vcxproj">
+      <Project>{3335CBE3-46DC-398E-9D70-6098EA3A805D}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

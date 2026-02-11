@@ -1,0 +1,14 @@
+#ifndef CAD2DBASE_GLOBAL_H
+#define CAD2DBASE_GLOBAL_H
+
+#include <QtCore/qglobal.h>
+
+#define CAD2DBASE_LIBRARY 1
+
+#if defined(CAD2DBASE_LIBRARY)
+#  define CAD2DBASE_EXPORT Q_DECL_EXPORT
+#else
+#  define CAD2DBASE_EXPORT Q_DECL_IMPORT
+#endif
+
+#endif // CAD2DBASE_GLOBAL_H

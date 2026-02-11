@@ -1,0 +1,134 @@
+# =====================================================
+# MaxLaserCam 项目 .gitignore
+# =====================================================
+
+# 构建目录
+build/
+build_*/
+
+# 用户项目目录
+src/cam_main/Project/
+
+# 输出目录中的生成文件 - 只忽略可执行文件和调试文件
+
+# 完全忽略 bin 目录及其所有内容
+bin/
+
+# 但是不要忽略 third_party 下的 bin 目录(包含预编译的 DLL)
+!third_party/**/bin/
+!third_party/**/bin/**
+
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.vcxproj.user
+*.opensdf
+*.sdf
+*.db
+*.opendb
+*.VC.db
+*.VC.opendb
+
+# Visual Studio 缓存/选项目录
+.vscode/
+.idea/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+#*.cmake
+!CMakeLists.txt
+cmake-build-*/
+
+# 编译产物
+*.obj
+*.o
+*.lo
+*.la
+*.al
+*.libs
+*.so
+*.so.*
+*.dylib
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Qt 生成文件
+*_autogen/
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.qm
+.qmake.stash
+
+# 调试文件
+*.dSYM/
+*.su
+*.idb
+*.pdb
+*.ilk
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+*.tlog
+*.lastbuildstate
+*.iobj
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlbhttp://yanfa-git.maxphotonics.com/xtkfb/camz/nestwin.git
+*.tli
+*.tlh
+*.bak
+*.cache
+*.manifest
+*.recipe
+*.res
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 编辑器备份文件
+*~
+*.swp
+*.swo
+*#
+
+# 包管理
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# 自动生成的文档
+docs/html/
+docs/latex/
+
+
+# 保留工具目录
+!tool/**/*.exe
